@@ -80,7 +80,7 @@
     observeDOM(callback) {
       const observer = new MutationObserver(() => callback());
       observer.observe(document.body, { childList: true, subtree: true });
-      console.log('👁 sapHelper observer started');
+      console.debug('👁 sapHelper observer started');
       return observer;
     },
 
@@ -88,7 +88,7 @@
      * Logs info banner for debugging.
      */
     logBanner(name, version) {
-      console.log(`🧩 Loaded ${name} Helper v${version}`);
+      console.debug(`🧩 Loaded ${name} Helper v${version}`);
     },
   };
 
